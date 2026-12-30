@@ -1,0 +1,7 @@
+{
+  "name": "zionspeaks-showcase",
+  "private": true,
+  "scripts": { "test": "node --test test/samples.test.js" },
+  "dependencies": { "world-countries": "5.1.0" },
+  "engines": { "node": ">=20" }
+}
